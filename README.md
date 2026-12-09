@@ -152,6 +152,9 @@ Both pages are in [`samples/`](samples/).
 
 ## Approach
 
+> 📐 The full design rationale, including why SymPy, the scope of work left, upgrade paths and **cost per
+> student**, is in **[ARCHITECTURE.md](ARCHITECTURE.md)**.
+
 ### The core idea: the AI that reads and talks is not the one that judges the maths
 
 LLMs are good at reading handwriting and at talking. They are unreliable at deciding whether a line of algebra is
