@@ -1,0 +1,106 @@
+{
+  "riya": {
+    "title": "Riya - gets it quickly",
+    "subtitle": "Linear equation, slips while opening a bracket",
+    "image": "riya.jpg",
+    "reading": {
+      "question_text": "Q3. Solve for x :  3(x - 2) = 2x + 5",
+      "question_math": "3(x - 2) = 2x + 5",
+      "task": "solve",
+      "variables": [
+        "x"
+      ],
+      "steps": [
+        {
+          "text": "3x - 2 = 2x + 5",
+          "note": "",
+          "bbox": [
+            126,
+            347,
+            409,
+            449
+          ]
+        },
+        {
+          "text": "3x - 2x = 5 + 2",
+          "note": "",
+          "bbox": [
+            104,
+            498,
+            386,
+            600
+          ]
+        },
+        {
+          "text": "x = 7",
+          "note": "",
+          "bbox": [
+            113,
+            643,
+            213,
+            743
+          ]
+        }
+      ],
+      "legibility": "good",
+      "unclear": ""
+    }
+  },
+  "aman": {
+    "title": "Aman - stays confused",
+    "subtitle": "Quadratic, divides both sides by x",
+    "image": "aman.jpg",
+    "reading": {
+      "question_text": "Q5. Solve for x :  2x² = 8x",
+      "question_math": "2x^2 = 8x",
+      "task": "solve",
+      "variables": [
+        "x"
+      ],
+      "steps": [
+        {
+          "text": "2x^2 = 8x",
+          "note": "",
+          "bbox": [
+            126,
+            259,
+            258,
+            354
+          ]
+        },
+        {
+          "text": "2x = 8",
+          "note": "dividing both sides by x",
+          "bbox": [
+            121,
+            379,
+            598,
+            500
+          ]
+        },
+        {
+          "text": "x = 8/2",
+          "note": "",
+          "bbox": [
+            109,
+            496,
+            226,
+            600
+          ]
+        },
+        {
+          "text": "x = 4",
+          "note": "",
+          "bbox": [
+            109,
+            636,
+            191,
+            727
+          ]
+        }
+      ],
+      "legibility": "good",
+      "unclear": ""
+    }
+  }
+}
