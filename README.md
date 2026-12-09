@@ -9,7 +9,7 @@ perfect solution. Like a good teacher with a red pen, it:
 4. **guides them to fix it themselves**. It changes its approach when a student stays confused, and never gives
    away the answer.
 
-> 🎥 **Demo video (≤ 5 min):** _add link here_
+> 🎥 **Demo video (≤ 5 min):** [Watch on Google Drive](https://drive.google.com/file/d/1J3fFFWjLhYM51Ddbkzj8fR1lUpdD967p/view?usp=sharing)
 
 | Diagnosis on the student's own page | The conversation and the teacher's view |
 |---|---|
